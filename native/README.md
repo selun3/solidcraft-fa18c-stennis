@@ -1,15 +1,15 @@
 # Native SolidCraft model downloads
 
-The six validated native documents are distributed with [release v0.1.0](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/tag/v0.1.0). Open them in **SolidCraft 0.40.0-rc.3**. Each document embeds its own geometry, materials, articulation, saved views, and studies.
+The six validated native documents are distributed with [release v0.1.0](https://github.com/selun3/solidcraft-fa18c-stennis/releases/tag/v0.1.0). Open them in **SolidCraft 0.40.0-rc.3**. Each document embeds its own geometry, materials, articulation, saved views, and studies.
 
 | Native download | Starting inspection state |
 | --- | --- |
-| [FA18C_Stennis_RC3_Master.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_Stennis_RC3_Master.sc) | Complete aircraft on USS John C. Stennis, in the launch configuration |
-| [FA18C_RC3_Aircraft.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Aircraft.sc) | Aircraft alone, retaining the complete internal assemblies |
-| [FA18C_RC3_Cockpit.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Cockpit.sc) | Canopy open and pilot hidden, with the cockpit accessible |
-| [FA18C_RC3_Internal_Systems.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Internal_Systems.sc) | Selected skins removed to expose installed systems |
-| [FA18C_RC3_Structure.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Structure.sc) | Additional equipment hidden to reveal structural members |
-| [F404_RC3_Engines.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/F404_RC3_Engines.sc) | Both engine cores exposed through casing and liner cutaways |
+| [FA18C_Stennis_RC3_Master.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_Stennis_RC3_Master.sc) | Complete aircraft on USS John C. Stennis, in the launch configuration |
+| [FA18C_RC3_Aircraft.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Aircraft.sc) | Aircraft alone, retaining the complete internal assemblies |
+| [FA18C_RC3_Cockpit.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Cockpit.sc) | Canopy open and pilot hidden, with the cockpit accessible |
+| [FA18C_RC3_Internal_Systems.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Internal_Systems.sc) | Selected skins removed to expose installed systems |
+| [FA18C_RC3_Structure.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Structure.sc) | Additional equipment hidden to reveal structural members |
+| [F404_RC3_Engines.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/F404_RC3_Engines.sc) | Both engine cores exposed through casing and liner cutaways |
 
 ## Download through GitHub CLI
 
@@ -17,7 +17,7 @@ Run these commands from the repository root, using a GitHub account with access 
 
 ```bash
 gh release download v0.1.0 \
-  --repo 0xlillith/solidcraft-fa18c-stennis \
+  --repo selun3/solidcraft-fa18c-stennis \
   --pattern '*.sc' \
   --dir native
 ```
@@ -26,18 +26,18 @@ For the complete project, including OBJ geometry and the reference-document sele
 
 ```bash
 gh release download v0.1.0 \
-  --repo 0xlillith/solidcraft-fa18c-stennis \
+  --repo selun3/solidcraft-fa18c-stennis \
   --pattern 'FA18C-Stennis-RC3-Realism-20261109.tar.xz' \
   --dir downloads
 ```
 
-The [ZIP bundle](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C-Stennis-RC3-Realism-20261109.zip) is also available. Download [SHA256SUMS.txt](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/SHA256SUMS.txt) to check the release assets.
+The [ZIP bundle](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C-Stennis-RC3-Realism-20261109.zip) is also available. Download [SHA256SUMS.txt](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/SHA256SUMS.txt) to check the release assets.
 
 For a quick native-file integrity check after downloading the six scenes into `native/`:
 
 ```bash
 gh release download v0.1.0 \
-  --repo 0xlillith/solidcraft-fa18c-stennis \
+  --repo selun3/solidcraft-fa18c-stennis \
   --pattern SHA256SUMS.txt \
   --dir native
 

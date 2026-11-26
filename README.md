@@ -6,16 +6,16 @@ An original detailed visual and kinematic assembly of a Legacy Hornet in a Stenn
 
 ## Open the model
 
-Download a native `.sc` file from [release v0.1.0](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/tag/v0.1.0) and open it in SolidCraft 0.40.0-rc.3. The native documents embed their geometry, materials, joints, motion studies, and saved views; Python and the OBJ files are only needed for rebuilding or editing the procedural geometry.
+Download a native `.sc` file from [release v0.1.0](https://github.com/selun3/solidcraft-fa18c-stennis/releases/tag/v0.1.0) and open it in SolidCraft 0.40.0-rc.3. The native documents embed their geometry, materials, joints, motion studies, and saved views; Python and the OBJ files are only needed for rebuilding or editing the procedural geometry.
 
 | Native download | Starting inspection state |
 | --- | --- |
-| [FA18C_Stennis_RC3_Master.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_Stennis_RC3_Master.sc) | Complete aircraft on USS John C. Stennis, in the launch configuration |
-| [FA18C_RC3_Aircraft.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Aircraft.sc) | Aircraft alone, retaining the complete internal assemblies |
-| [FA18C_RC3_Cockpit.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Cockpit.sc) | Canopy open and pilot hidden, with the cockpit accessible |
-| [FA18C_RC3_Internal_Systems.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Internal_Systems.sc) | Selected skins removed to expose installed systems |
-| [FA18C_RC3_Structure.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Structure.sc) | Additional equipment hidden to reveal structural members |
-| [F404_RC3_Engines.sc](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/F404_RC3_Engines.sc) | Both engine cores exposed through casing and liner cutaways |
+| [FA18C_Stennis_RC3_Master.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_Stennis_RC3_Master.sc) | Complete aircraft on USS John C. Stennis, in the launch configuration |
+| [FA18C_RC3_Aircraft.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Aircraft.sc) | Aircraft alone, retaining the complete internal assemblies |
+| [FA18C_RC3_Cockpit.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Cockpit.sc) | Canopy open and pilot hidden, with the cockpit accessible |
+| [FA18C_RC3_Internal_Systems.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Internal_Systems.sc) | Selected skins removed to expose installed systems |
+| [FA18C_RC3_Structure.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C_RC3_Structure.sc) | Additional equipment hidden to reveal structural members |
+| [F404_RC3_Engines.sc](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/F404_RC3_Engines.sc) | Both engine cores exposed through casing and liner cutaways |
 
 Start with **FA18C_Stennis_RC3_Master.sc** and apply the saved **Launch aircraft** view. Other useful views include **Cockpit overhead**, **Cockpit pilot eye**, **Wing structure**, and **Twin F404 cutaway**. The **Launch pose** motion study restores the launch configuration.
 
@@ -23,9 +23,9 @@ Inspection files retain their hidden aircraft parts. Show those bodies again in 
 
 ### Complete project bundles
 
-- [Complete TAR.XZ bundle](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C-Stennis-RC3-Realism-20261109.tar.xz) — compact download, approximately 43 MB.
-- [Complete ZIP bundle](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C-Stennis-RC3-Realism-20261109.zip) — the same project payload in ZIP format.
-- [Release asset SHA-256 checksums](https://github.com/0xlillith/solidcraft-fa18c-stennis/releases/download/v0.1.0/SHA256SUMS.txt).
+- [Complete TAR.XZ bundle](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C-Stennis-RC3-Realism-20261109.tar.xz) — compact download, approximately 43 MB.
+- [Complete ZIP bundle](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/FA18C-Stennis-RC3-Realism-20261109.zip) — the same project payload in ZIP format.
+- [Release asset SHA-256 checksums](https://github.com/selun3/solidcraft-fa18c-stennis/releases/download/v0.1.0/SHA256SUMS.txt).
 
 Both bundles include all six native scenes, per-component OBJ geometry, the scene manifest, procedural Python source, delivery documentation, compact verification records, and the selected NASA reference PDFs. Manufacturer, simulator, conference, and other link-only references are listed in [REFERENCE_LINKS.md](REFERENCE_LINKS.md).
 
